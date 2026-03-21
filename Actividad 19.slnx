@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="E1/E1.csproj" />
+  <Project Path="E10/E10.csproj" Id="384b1c8d-f37d-4c91-bdf6-174166d5b77d" />
   <Project Path="E2/E2.csproj" />
   <Project Path="E3/E3.csproj" />
   <Project Path="E4/E4.csproj" />
