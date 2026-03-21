@@ -9,6 +9,7 @@ do
     if (!correcto)
     {
         Console.WriteLine("Edad invalida... vuelva a intentar");
+        Console.WriteLine("Precione cualquier tecla, para que pueda volver a intentar");
     }
     Console.ReadKey();
 } while (!correcto);
