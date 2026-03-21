@@ -14,7 +14,6 @@ do
     }
     Console.ReadKey();
 } while (!correcto);
-
 Console.Clear();
-Console.WriteLine("Fecha válida en formato corto: " + fecha.ToShortDateString());
+Console.WriteLine($"Fecha válida en formato corto: {fecha}");
 Console.ReadKey();
